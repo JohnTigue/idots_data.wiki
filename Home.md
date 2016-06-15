@@ -1,14 +1,20 @@
-This repository contains a library of time series for infectious diseases. 
-- Some of this data is actually historically accurate (or believed to be; or to the best of our knowledge). 
-- Some of the data is forecasts of actual in progress outbreaks.
-- Some of the data is fictional or completely speculative, say, from simulations.
+This repository contains a library of time series for infectious diseases. All data conforms to the [Outbreak Time Series Specification](https://github.com/JohnTigue/outbreak_time_series/wiki/Outbreak-Time-Series-Specification-Overview).
 
-One of these cases is particularly interesting: certified data about real outbreaks in progress. In the main branch of this repository, any data in the `certified/` directory is asserted by me (John Tigue, which really means nothing; long term, some authority organization should be established for making such assertions; **Note** such an authority would simply verify signatures. **There should never be [a central authority](https://www.youtube.com/watch?v=j-_UQOx2VYU) for this data.**) as being certified as having been published by the named organization or individual. In other words, I (or my software) checked the digital signature on the data from each source. By signing the library I am asserting that all the data is "good." Nonetheless, anyone can also verify the signatures of the submitted data.
+There are multiple types of outbreak time series in this library. Some are actually believed to be historically accurate. Some are simulations of either the past or possible futures. Some of the time series are digitally signed.
 
+For data in this repository to be in the master default branch means that:
+- the data was digitally signed by the publisher
+- the data was verified against the digital signature
+- the data passed validation tests for conformance to the [Outbreak Time Series Specification](https://github.com/JohnTigue/outbreak_time_series/wiki/Outbreak-Time-Series-Specification-Overview)
+
+## Contributing data
 To submit data, create a branch, and make a pull request, [digitally signed](https://ariejan.net/2014/06/04/gpg-sign-your-git-commits/). I (or my software) will check the signatures, validate the data, and accept the pull request. 
 
-My actions are simply a convenience for data consumers. Everything I do can be done by others. **There should never be a central authority for this data.** Certainly well-known entities (WHO, CDC, various governmental bodies, NGOs, etc.) will provide repositories just like this one but that does not make them a central authority – merely a well-know entity asserting statements about some documents which comply to the Outbreak Time Series Specification.
+The signed data repository is the authority. There is no central authority organization for this information. Anyone can copy and host the repository.
 
+Certainly, some well-known entities (for example: WHO, CDC, various governmental bodies, NGOs, etc.) may wish to provide repositories just like this one but that does not make them a central authority – merely a well-know entity asserting (via digital signatures) statements about some documents which comply to the Outbreak Time Series Specification.
+
+## License
 The repository is licensed under Apache 2.0. Do with the data as you please, no attribution required.
 
 
